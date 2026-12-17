@@ -1,16 +1,104 @@
-# React + Vite
+# Shravani Patil — Developer Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A personal portfolio built with React and TypeScript, presented as an interactive terminal-inspired workspace. It brings together selected projects, technical skills, internship experience, education, and contact options.
 
-Currently, two official plugins are available:
+## Portfolio sections
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **About** — introduction and current focus
+- **Technical stack** — programming, frontend, database, security, and development tools
+- **Selected work** — project summaries and details
+- **Experience** — internship experience
+- **Journey** — education and learning milestones
+- **Contact** — links and a contact form
 
-## React Compiler
+The interface includes a terminal-style entry screen, command navigation, project detail modals, responsive navigation, and a contact form integrated with EmailJS.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Featured projects
 
-## Expanding the ESLint configuration
+The portfolio currently showcases:
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **AlgoTrace** — interactive DSA algorithm visualizer and learning platform
+- **Scan My Food** — Android food-discovery application
+- **SELLMATE-AI** — AI growth and agentic automation platform
+- **CyberSentinel** — behavioral ransomware early-detection project
+- **ClipMind-AI** — AI productivity project developed during an Infosys Springboard internship
+- **MediBridge** — a project focused on simplifying the supply chain between suppliers and retailers
+- **Café Management System** — café operations management project
+
+See the portfolio's Work section for the descriptions currently presented for each project.
+
+## Tech stack
+
+- React 19
+- TypeScript
+- Vite
+- Tailwind CSS
+- EmailJS Browser SDK
+
+## Getting started
+
+### Prerequisites
+
+- Node.js
+- npm
+- Git
+
+### Clone the repository
+
+```bash
+git clone https://github.com/pshravani1276/Portfolio.git
+cd Portfolio
+```
+
+### Install dependencies
+
+```bash
+npm install
+```
+
+### Configure environment
+
+The contact form uses EmailJS. Review the EmailJS configuration in the application and use your own EmailJS service and template settings when running your own deployment. Do not place private keys or secrets in source control.
+
+### Run locally
+
+```bash
+npm run dev
+```
+
+### Build for production
+
+```bash
+npm run build
+```
+
+### Run lint checks
+
+```bash
+npm run lint
+```
+
+## Repository structure
+
+```text
+Portfolio/
+├── public/
+├── src/
+│   ├── assets/
+│   ├── App.tsx
+│   ├── index.css
+│   └── main.tsx
+├── package.json
+├── package-lock.json
+└── README.md
+```
+
+## Notes for contributors
+
+- Keep project descriptions and skills aligned with work that has actually been completed.
+- Never commit passwords, private API keys, or personal documents that are not intended for public access.
+- Test the production build before publishing changes.
+
+---
+
+**Built by Shravani Patil** · Learning, building, and exploring secure software.
